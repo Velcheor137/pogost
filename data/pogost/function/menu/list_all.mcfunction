@@ -1,0 +1,3 @@
+# Макрос (поля gl): строка списка «Все могилы» и кнопка удаления
+$data modify storage pogost:tmp gd.actions append value {label:[{text:"№$(seq) $(name)",color:"#9B7CFF",bold:true},{text:" $(x) $(y) $(z)",color:"#FF9F5A"},{text:" · $(dimname) · стопок: $(n)",color:"#8D99AE"}],tooltip:{text:"Посмотреть, что внутри"},width:340,action:{type:"minecraft:run_command",command:"trigger pogost set $(v1)"}}
+$data modify storage pogost:tmp gd.actions append value {label:{text:"✖",color:"#FF6B6B",bold:true},tooltip:{text:"Удалить могилу №$(seq) ($(name)). Вещи и опыт выпадут на её месте"},width:30,action:{type:"minecraft:run_command",command:"trigger pogost set $(v9)"}}

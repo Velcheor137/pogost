@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "§5§lПогост §7— могилы после смерти\n§7Minecraft 26.3 · форк ST Graves",
+    "min_format": [
+      97,
+      0
+    ],
+    "max_format": 121
+  }
+}
